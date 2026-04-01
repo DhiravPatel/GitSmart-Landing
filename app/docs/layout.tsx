@@ -1,0 +1,20 @@
+import { DocsSidebar } from "@/components/docs/sidebar"
+import { DocsHeader } from "@/components/docs/header"
+
+export default function DocsLayout({
+  children,
+}: {
+  children: React.ReactNode
+}) {
+  return (
+    <div className="min-h-screen bg-background">
+      <DocsHeader />
+      <div className="flex">
+        <DocsSidebar />
+        <main className="flex-1 min-w-0">
+          {children}
+        </main>
+      </div>
+    </div>
+  )
+}
